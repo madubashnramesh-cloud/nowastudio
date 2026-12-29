@@ -101,6 +101,27 @@ body::before {
         background-position: 250px 500px;
         opacity: .4;
     }
+}body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.5;
+    background-image:
+      radial-gradient(circle, gold 1px, transparent 2px),
+      radial-gradient(circle, #d4af37 1px, transparent 3px);
+    background-size: 90px 110px, 150px 170px;
+    animation: floatingGold 8s linear infinite;
+}
+
+@keyframes floatingGold {
+    from {
+        background-position: 0 0, 0 0;
+    }
+    to {
+        background-position: 90px 300px, -150px 250px;
+    }
 }</style>
 </head>
 <body>
